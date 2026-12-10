@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
+source-git-commit: 3212b6e570278c2c9143306303cf9e949bc2fd52
 workflow-type: tm+mt
-source-wordcount: 1699
-ht-degree: 43%
-
+source-wordcount: '1731'
+ht-degree: 42%
 ---
-
 # 了解和設定機器人規則
 
 機器人規則可讓您移除報告套裝中，由已知編目程式和機器人產生的流量。 移除機器人流量可針對使用者在您網站上的活動提供更準確的測量。
@@ -49,7 +47,7 @@ ht-degree: 43%
 
 >[!NOTE]
 >
->Adobe Experience Platform Edge Network提供[機器人偵測服務](https://experienceleague.adobe.com/docs/experience-platform/datastreams/bot-detection.html?lang=zh-hant)，該服務會標籤識別為來自機器人的點選。 Adobe Analytics中使用的機器人偵測程式是獨立的，不會參考透過Edge Network到達的資料中所包含的機器人分數。 不過，這兩個系統使用相同的IAB機器人清單。
+>Adobe Experience Platform Edge Network提供個別的[機器人偵測服務](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection)，可新增機器人分數至透過Edge Network傳送的資料。 透過Edge Network傳送的Analytics資料會經過這兩個系統，但Analytics機器人規則不會使用機器人分數。 這兩個系統都可以使用IAB機器人清單，但結果可能有所不同，因為資料流機器人偵測也支援其自己的規則和訊號型偵測。 若要在Analytics報表中使用機器人分數，請參閱[使用Edge Network機器人分數](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-removal.md#edge-bot-score)。
 
 ## 更新或上傳機器人規則
 
@@ -60,7 +58,7 @@ ht-degree: 43%
 
 >[!BEGINSHADEBOX]
 
-如需示範影片，請參閱![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [設定機器人規則](https://experienceleague.adobe.com/zh-hant/docs/analytics-learn/tutorials/administration/manage-report-suites/configure-bot-rules-in-analytics){target="_blank"}。
+如需示範影片，請參閱![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [設定機器人規則](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/administration/manage-report-suites/configure-bot-rules-in-analytics){target="_blank"}。
 
 >[!ENDSHADEBOX]
 
@@ -69,21 +67,21 @@ ht-degree: 43%
 
 1. 移至&#x200B;**[!UICONTROL Analytics]** > **[!UICONTROL 管理員]** > **[!UICONTROL 報表套裝]**。
 
-1. 選取您要更新機器人規則的報表套裝，然後選取&#x200B;**[!UICONTROL 編輯設定]** > **[!UICONTROL 一般]** > **[!UICONTROL 機器人規則]**。
+1. Select您要更新機器人規則的報表套裝，然後選取&#x200B;**[!UICONTROL 編輯設定]** > **[!UICONTROL 一般]** > **[!UICONTROL 機器人規則]**。
 
 1. 使用下列任一選項來更新或上傳報表套裝的機器人規則：
 
-   * 選取&#x200B;[!UICONTROL **啟用IAB機器人篩選規則**]&#x200B;以移除IAB （國際Advertising局）的「國際編目程式與機器人清單」中的機器人，進而移除機器人流量。
+   * Select [!UICONTROL **啟用IAB機器人篩選規則**]&#x200B;以移除IAB （國際Advertising局）國際編目程式與機器人清單中的機器人，進而移除機器人流量。
 
      建議您至少選取此選項。
 
      如需詳細資訊，請參閱下節，[標準IAB機器人規則](#standard-iab-bot-rules)。
 
-   * 選取&#x200B;[!UICONTROL **新增規則**]，以根據使用者代理程式、IP位址或IP範圍來定義與新增自訂機器人規則。
+   * Select [!UICONTROL **新增規則**]，以根據使用者代理程式、IP位址或IP範圍來定義與新增自訂機器人規則。
 
      如需詳細資訊，請參閱以下小節： [自訂機器人規則](#custom-bot-rules)。
 
-   * 在&#x200B;[!UICONTROL **選取要匯入的CSV機器人檔案**]&#x200B;區域旁邊，選取&#x200B;[!UICONTROL **選取檔案**]，然後選取定義機器人規則的CSV檔案。
+   * 在&#x200B;[!UICONTROL **要匯入的Select CSV機器人檔案**]&#x200B;區域旁邊，選取&#x200B;[!UICONTROL **選擇檔案**]，然後選取定義機器人規則的CSV檔案。
 
      如需詳細資訊，請參閱以下章節： [上傳機器人規則](#upload-bot-rules)。
 
@@ -173,11 +171,11 @@ Adobe 無法提供詳細的 IAB 機器人清單給客戶，但您可使用「機
 
    * **IP 範圍符合**：使用「IP 開頭」和「IP 結尾」欄，定義 IP 位址的範圍。 您可以使用萬用字元來比對 IP 範圍，例如 `10.10.10.*` 到 `10.10.20.*`。 「符合規則」、「代理包含」和「代理排除」必須為空。
 
-1. 在「報表套裝管理器」的「機器人規則」頁面上，在&#x200B;[!UICONTROL **選取要匯入的CSV機器人檔案**]&#x200B;區域旁，選取&#x200B;[!UICONTROL **選取檔案**]，然後選取定義您要匯入之機器人規則的CSV檔案。
+1. 在「報表套裝管理器」的「機器人規則」頁面上，在要匯入的&#x200B;[!UICONTROL **Select CSV機器人檔案**]&#x200B;區域旁邊，選取「[!UICONTROL **選擇檔案**]」，然後選取定義您要匯入之機器人規則的CSV檔案。
 
-1. （選擇性）選取&#x200B;**[!UICONTROL 覆寫現有規則]**&#x200B;核取方塊，刪除所有現有規則並以上傳檔案中定義的規則加以取代。
+1. （選用） Select的&#x200B;**[!UICONTROL 覆寫現有規則]**&#x200B;核取方塊可刪除所有現有規則，並以上傳檔案中定義的規則加以取代。
 
-1. 選取&#x200B;[!UICONTROL **匯入檔案**]。
+1. Select [!UICONTROL **匯入檔案**]。
 
 1. 在&#x200B;[!UICONTROL **規則集**]&#x200B;區域中，檢閱匯入的規則。
 
@@ -189,9 +187,9 @@ Adobe 無法提供詳細的 IAB 機器人清單給客戶，但您可使用「機
 
 1. 移至&#x200B;**[!UICONTROL Analytics]** > **[!UICONTROL 管理員]** > **[!UICONTROL 報表套裝]**。
 
-1. 選取包含您要匯出之機器人規則的報表套裝，然後選取&#x200B;**[!UICONTROL 編輯設定]** > **[!UICONTROL 一般]** > **[!UICONTROL 機器人規則]**。
+1. 將包含您要匯出之機器人規則的報表套裝Select，然後選取「**[!UICONTROL 編輯設定]** > **[!UICONTROL 一般]** > **[!UICONTROL 機器人規則]**」。
 
-1. 選取「**[!UICONTROL 匯出機器人規則]**」，然後將CSV檔案儲存至您的檔案系統。
+1. Select **[!UICONTROL 匯出機器人規則]**，然後將CSV檔案儲存至您的檔案系統。
 
 ## 機器人規則對資料彙集的影響 {#section_F01A3130E7A04A9993371CF26F6586F2}
 
