@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Data quality
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0ba418a49e6a226540e0791f0138027566022d6f
+source-git-commit: 49d506c48f136a15587f0576edf7bd4032034722
 workflow-type: tm+mt
-source-wordcount: '778'
-ht-degree: 48%
+source-wordcount: '1083'
+ht-degree: 35%
 ---
 # 在 Adobe Analytics 移除機器人
 
@@ -49,6 +49,22 @@ Adobe Analytics提供多個選項，用於從報表中移除機器人流量：
 | 自訂機器人規則 | 您可以根據使用者代理、IP 位址或 IP 範圍來定義與新增自訂機器人規則。 |
 
 如需詳細資訊，請參閱[瞭解並設定機器人規則](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md)。
+
+## 使用Edge Network機器人分數 {#edge-bot-score}
+
+如果您透過Adobe Experience Platform Edge Network傳送資料給Adobe Analytics，也可以使用[資料流機器人偵測](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection)。 資料流機器人偵測會將從`0`到`1`的機器人分數加到每個事件，其中`0`表示該事件不被視為機器人流量。 根據您的資料流設定，分數可以包含小數值，反映Edge Network對事件來自機器人的信賴度。
+
+透過Edge Network傳送的Analytics資料會經過這兩個系統：資料流機器人偵測會新增機器人分數，然後Analytics會套用您報表套裝的[機器人規則](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md)。 Analytics機器人規則不會使用機器人分數，因此分數不會自行從報表中移除任何資料。 由於Analytics機器人規則已移除相符的點選，因此機器人分數對於這些規則未擷取的流量最有用，例如訊號型偵測或資料流機器人偵測規則所標幟的事件。 若要在報表中使用機器人分數：
+
+1. 建立將內容資料變數`a.x.botdetection.score`複製到eVar的[處理規則](/help/admin/tools/manage-rs/edit-settings/general/processing-rules/pr-overview.md)。 分數到達此內容資料變數，因為`botDetection.score`不是Analytics自動對應的[XDM欄位之一](/help/implement/aep-edge/xdm-var-mapping.md)。
+1. 在eVar的[設定](/help/admin/tools/manage-rs/edit-settings/conversion-var-admin/conversion-var-admin.md)中，將&#x200B;**[!UICONTROL 過期時間]**&#x200B;設為&#x200B;**[!UICONTROL 點選]**，讓每個分數僅套用至它來自的事件。
+1. [建立區段](/help/components/segmentation/segmentation-workflow/seg-build.md)，排除您視為機器人流量的機器人分數值。 將此區段套用至您的Analysis Workspace專案，或在[虛擬報表套裝](/help/components/vrs/vrs-about.md)中使用它，以從所有報表中移除該流量。
+
+>[!TIP]
+>
+>eVar值為文字，因此區段無法以數字方式比較機器人分數。 請改用文字運運算元，例如&#x200B;**[!UICONTROL 等於]** `1`或&#x200B;**[!UICONTROL 開頭為]** `0.9`。
+
+若要同時報告相符的機器人或規則名稱，請將`a.x.botdetection.name`對應至第二個eVar。
 
 ## 使用 Adobe 工具組合
 
