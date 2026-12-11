@@ -22,10 +22,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: 8dce245353a4eb225fcfab4e10bbb48ff68d77af
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 30%
+source-wordcount: '1387'
+ht-degree: 27%
 ---
 # 區段的比較運運算元
 
@@ -49,6 +49,18 @@ ht-degree: 30%
 
 * 區段規則&#x200B;**[!UICONTROL 頁面名稱]** **[!UICONTROL 符合]** `* product`將符合上述頁面名稱。
 * 但是，規則&#x200B;**[!UICONTROL 頁面名稱]** **[!UICONTROL 符合]** `My \* product`只符合頁面名稱&#x200B;*My*&#x200B;產品*。
+
+## 區段值中的空格 {#spaces}
+
+{{release-limited-testing-section}}
+
+區段會將空格視為您輸入值的一部分。 這包括值開頭、中間或結尾的空格。
+
+* **值開頭或結尾的空格**：值開頭或結尾的空格會變更值相符的內容。 例如，假設您的應用程式ID維度包含值`MyApp 1.4.2`和`MyApp 2.21.0`，而您想要排除所有版本1版本：
+  * **[!UICONTROL 應用程式識別碼]** **[!UICONTROL 不包含]** ` 1.` （空格後面接著`1.`）排除`MyApp 1.4.2`但保留`MyApp 2.21.0`。
+  * **[!UICONTROL 應用程式識別碼]** **[!UICONTROL 不包含]** `1.` （沒有空格）會排除這兩個值，因為`2.21.0`也包含`1.`。
+* **字詞間有空格**： **[!UICONTROL 包含]**&#x200B;運運算元會評估整個值，包括字詞間的空格。 例如，**[!UICONTROL 頁面名稱]** **[!UICONTROL 包含]** `post office`符合&#x200B;*張貼辦公時間*，但不符合&#x200B;*張貼評論*&#x200B;或&#x200B;*張貼辦公地點*。 若要比對包含數個字之任何字的專案，請使用&#x200B;**[!UICONTROL 包含任何]**。
+* **只包含空格的值**：只包含空格的值會像任何其他值一樣進行評估。 例如，**[!UICONTROL Page Name]** **[!UICONTROL 包含]**&#x200B;單一空格，符合包含空格的頁面名稱。
 
 ## 標準運算子
 
@@ -98,6 +110,6 @@ ht-degree: 30%
 
 >[!BEGINSHADEBOX]
 
-如需示範影片，請參閱![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [不同的維度計數](https://experienceleague.adobe.com/zh-hant/docs/analytics-learn/tutorials/components/segmentation/segmentation-on-distinct-dimension-counts){target="_blank"}。
+如需示範影片，請參閱![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [不同的維度計數](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/components/segmentation/segmentation-on-distinct-dimension-counts){target="_blank"}。
 
 >[!ENDSHADEBOX]
