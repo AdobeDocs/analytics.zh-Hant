@@ -39,14 +39,14 @@ topic_v2:
     internal-label: Data collection
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 1cf0bd3b9f7b10b4c1001359c37a8a336c23b27d
+source-git-commit: 63fd2c99dcb3dd4abc07c1a49ce7cae813c5d929
 workflow-type: tm+mt
-source-wordcount: '2008'
-ht-degree: 24%
+source-wordcount: '2173'
+ht-degree: 23%
 ---
 # 最新Adobe Analytics發行說明（2026年10月至12月）
 
-**上次更新日期**：2026年12月11日
+**上次更新日期**：2026年12月16日
 
 以下發行說明涵蓋2026年10月發行期間。 Adobe Analytics 版本發行採用[持續傳遞模式](releases.md)，透過擴充性更高的分階段方式進行功能部署。 因此，這些發行說明每月會更新多次。 請定期進行檢查。
 
@@ -82,6 +82,12 @@ ht-degree: 24%
 **排程報告**： AN-512029、AN-498635、AN-494373、AN-493900
 **分段**： AN-501768、AN-504667、AN-510436、AN-510285、AN-513289、AN-458284、AN-463078
 **其他**： AN-511521、AN-508173、AN-508526、AN-510535、AN-504260、AN-502125、AN-501895、AN-504002、AN-498558、AN-497014、AN-495628、AN-499726、AN-499399、AN-510733
+
+### 給 Adobe Analytics 管理員的重要通知 {#admin}
+
+| 通知 | 新增或更新日期 | 說明 |
+| --- | --- | --- |
+| **資料摘要中的DMA資料即將變更** | 2026年12月15日 | Nielsen已更新其指定市場區域(DMA)資料（與資料摘要相關）的授權條款。 自&#x200B;**2027年3月31日起**，資料摘要中的`geo_dma`和`m_geo_dma`欄僅會針對直接與Nielsen有授權合約的組織填入。 對於所有其他組織，這些欄會保留在資料摘要中，以便現有摘要設定可繼續運作，但它們在新傳送的檔案中包含空白字串(`""`)。<p>此變更不會影響Analysis Workspace、Data Warehouse或排程報表中的DMA資料。 在2027年3月31日之前傳送的資料摘要檔案不會變更。</p><p>如果您的組織仰賴資料摘要中的DMA資料，請在2027年3月31日前開始Nielsen授權程式，以免中斷。</p><p>如需詳細資訊，包括如何在取得Nielsen授權後，為貴組織啟用DMA資料，請參閱資料摘要中的[DMA資料](/help/export/analytics-data-feed/c-df-contents/dma-data.md)。</p> |
 
 ### 生命週期結束 (EOL) 重要通知 {#eol}
 
