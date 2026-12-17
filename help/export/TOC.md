@@ -4,13 +4,11 @@ audience: end-user
 user-guide-title: Analytics 匯出指南
 breadcrumb-title: 匯出指南
 user-guide-description: 了解如何使用資料摘要和 Data Warehouse 檢索資料輸出。
-source-git-commit: d4db20e3498d54162806b3fdef0b34f45c93a6ff
+source-git-commit: 72093fe6b4d3fb12e5fcfe689f6dc3011bf5087b
 workflow-type: tm+mt
-source-wordcount: '271'
+source-wordcount: '273'
 ht-degree: 94%
-
 ---
-
 
 # Adobe Analytics 匯出指南 {#export}
 
@@ -30,6 +28,7 @@ ht-degree: 94%
     + [銷售 eVar 查閱](analytics-data-feed/c-df-contents/merchandising-evar-lookup.md)
     + [特殊字元](analytics-data-feed/c-df-contents/datafeeds-spec-chars.md)
     + [延遲送達點選](analytics-data-feed/c-df-contents/late-arriving-hits.md)
+    + [DMA資料](analytics-data-feed/c-df-contents/dma-data.md)
   + [資料摘要常見問答集](analytics-data-feed/df-faq.md)
   + [資料摘要最佳做法](analytics-data-feed/data-feeds-best-practices.md)
   + [資料摘要的疑難排解](analytics-data-feed/troubleshooting.md)
