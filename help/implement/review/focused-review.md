@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: aba67b7bcaf7b1676a9477af90f410f00a16f305
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 62%
+source-wordcount: '530'
+ht-degree: 53%
 ---
 # 重點審視 (每次網站發佈後)
 
@@ -43,16 +43,16 @@ ht-degree: 62%
 
 ## &#x200B;1. 從您的5大KPI開始
 
-明瞭 5 大關鍵績效指標 (KPI) 有助於確定必須檢查哪些相關量度和維度。 如果您已有6個月未更新KPI，或您的企業尚未建立KPI，請依照[這些指示](/help/implement/review/define-kpis.md)操作。
+瞭解您的5大關鍵績效指標(KPI)，可協助您決定需要檢查的相關量度和維度。 如果您已有6個月未更新KPI，或您的企業尚未建立KPI，請依照[這些指示](/help/implement/review/define-kpis.md)操作。
 
 ## &#x200B;2. 確認您的KPI量度和變數仍正常運作
 
 請記住，隨時間更新程式碼可能會有無預期的影響。 建議確認與 [5 大 KPI](/help/implement/review/define-kpis.md) 相關的所有量度和維度仍正常運作。 理想情況下，發佈網站後就應立即完成這項工作；如果您最近幾個月從未執行此作業，請&#x200B;*立即*。 執行方法：
 
 * 建立控制面板，檢視這些重要度量和變數每小時的趨勢（或為每個度量設定[警報](/help/components/alerts/alerts-overview.md)）。 監控一兩天，確認資料走勢符合預期，且資料正確無誤。 尋找轉折點。 做好準備，以便在發現任何關鍵問題時能立即解決。 如果有任何不一致的地方，請檢查資料層、標籤管理程式規則和處理規則，從中尋找原因。
-* 重新執行 [Analytics 運作狀態控制面板](https://express.adobe.com/page/tnNQGNlfzta3b/)，監控 KPI 量度和變數的主要趨勢。
+* 重新執行 [Analytics 運作狀態控制面板](https://adobe.ly/aahealth)，監控 KPI 量度和變數的主要趨勢。
 
-*如需確認量度和變數正常運作的詳細資訊，請參閱 Adobe Analytics Champion 專家 Sarah Owen 提供的[這些秘訣](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-discussions/my-five-best-tips-for-keeping-adobe-analytics-humming/td-p/388608?profile.language=zh-Hant)。*
+*如需確認量度和變數正常運作的詳細資訊，請參閱 Adobe Analytics Champion 專家 Sarah Owen 提供的[這些秘訣](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134)。*
 
 ## &#x200B;3. 徹底檢查網站更新區段的資料
 
@@ -62,7 +62,7 @@ ht-degree: 62%
 
 如果您最近曾新增或變更任何量度或變數，請務必更新業務需求文件 (BRD) 和解決方案設計參考資料 (SDR)。
 
-如果您沒有這些實作檔案，請先匯出變數清單，再使用[此範本](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document.html?lang=zh-Hant#implementation)建立BRD或SDR。
+如果您沒有這些實作檔案，請先匯出變數清單，再使用[此範本](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document)建立BRD或SDR。
 
 ## &#x200B;5. 立即解決資料品質不如預期的問題
 
@@ -73,7 +73,7 @@ ht-degree: 62%
 
 >[!BEGINSHADEBOX]
 
-請參閱![VideoCheckout](/help/assets/icons/VideoCheckedOut.svg) [檢閱您的實作](https://video.tv.adobe.com/v/3440180?captions=chi_hant&quality=12&learn=on){target="_blank"}以取得示範影片。
+請參閱![VideoCheckout](/help/assets/icons/VideoCheckedOut.svg) [檢閱您的實作](https://video.tv.adobe.com/v/328340?quality=12&learn=on){target="_blank"}以取得示範影片。
 
 >[!ENDSHADEBOX]
 
