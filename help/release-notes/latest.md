@@ -39,14 +39,14 @@ topic_v2:
     internal-label: Data collection
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 1cf0bd3b9f7b10b4c1001359c37a8a336c23b27d
+source-git-commit: 63fd2c99dcb3dd4abc07c1a49ce7cae813c5d929
 workflow-type: tm+mt
-source-wordcount: '2008'
-ht-degree: 24%
+source-wordcount: '2173'
+ht-degree: 23%
 ---
 # 最新Adobe Analytics發行說明（2026年10月至12月）
 
-**上次更新日期**：2026年12月11日
+**上次更新日期**：2026年12月16日
 
 以下發行說明涵蓋2026年10月發行期間。 Adobe Analytics 版本發行採用[持續傳遞模式](releases.md)，透過擴充性更高的分階段方式進行功能部署。 因此，這些發行說明每月會更新多次。 請定期進行檢查。
 
@@ -59,12 +59,12 @@ ht-degree: 24%
 | **視覺效果中簡潔的圖例標籤**<br/>&#x200B;您現在可以縮短視覺效果圖例標籤，讓您一眼就能分辨出來。 [!UICONTROL 簡明標籤]設定會聰明地專注於資訊，藉由移除每個標籤共用的量度、區段、維度專案或日期範圍名稱，來區分不同的標籤。<p>如果沒有簡潔的標籤，每個圖例標籤都會重複共用名稱，這可能會導致標籤變長，差異只會在暫留時顯示。</p><p>簡潔的標籤預設為關閉，且可用於區域、長條圖、下拉式方塊、環圈圖、長條圖、水準長條圖、折線圖和文氏圖表視覺效果，包括棧疊版本。</p><p>如需詳細資訊，請參閱[簡明的標籤](/help/analyze/analysis-workspace/visualizations/freeform-analysis-visualizations.md#concise-labels)。</p> | | 2026年10月29日 |
 | **自動產生元件和專案的說明** <br/>您現在可以自動產生維度、量度、計算量度、區段和日期範圍的說明。 這可協助Workspace使用者瞭解要使用哪些元件，尤其是在具有大型元件庫的組織中。 <p>您可以產生單一元件的說明，或同時產生許多元件的說明。 如需詳細資訊，請參閱[自動產生說明](/help/analyze/analysis-workspace/components/add-component-descriptions.md#automatically-generate-descriptions)。</p><p>您也可以在您[儲存專案](/help/analyze/analysis-workspace/build-workspace-project/save-projects.md)或從[專案資訊和設定](/help/analyze/analysis-workspace/build-workspace-project/create-projects.md#project-info-settings)產生Workspace專案的說明。</p> | 2026年10月29日 | 2026年11月18日 |
 | **Data Warehouse報告中的分類資料改善**<br/> Data Warehouse報告中的分類資料現在更準確。 有了這些改善功能，您可能會在Data Warehouse報表中注意到下列差異：<ul><li>**您先前看到分類值的空白值**：從分類設定中刪除分類值時，Data Warehouse現在會正確顯示空白。 過去，已刪除的分類值可能會持續出現在之後的報表中。</li><li>**更完整的分類值**：某些情況下，Data Warehouse先前只顯示數個不同分類值中的一個。 Data Warehouse現在會顯示每個值。</li><li>**在Analysis Workspace中，分類值的呈現方式可能不同（不常見）**： Data Warehouse可以顯示所有關聯的分類值，而Analysis Workspace只會呈現單一值。 因此，Data Warehouse和Analysis Workspace之間的分類值偶爾可能會有所不同。</li></ul><p>如需詳細資訊，請參閱[Data Warehouse中的分類維度](/help/export/data-warehouse/component-support.md#classifications)。</p> | 2026年10月14日 | 2027年1月 |
-| **已改善Data Warehouse區段中的空間處理**<br/>&#x200B;為了更符合Analysis Workspace，Data Warehouse現在會在區段值中保留空間。 這包括值開頭、中間或結尾的空格。<p>之前，Data Warehouse會依照下列方式處理空格：</p><ul><li>區段值開頭和結尾的空格已移除。</li><li>系統會將字詞之間的空格視為「contains」運運算元的分隔符號，因此每個字詞都會被評估為個別的值。</li><li>僅包含空格的值會因「contains」運運算元而被忽略。</li></ul><p>由於此變更，部分使用區段的Data Warehouse報表可能會傳回不同的結果。 如果您的區段使用包含空格的值，請檢查這些報表是否傳回您預期的結果。</p><p>如需詳細資訊，請參閱區段值[&#128279;](/help/components/segmentation/seg-reference/seg-operators.md#spaces)中的空格。</p> | | 2027年1月4日 |
+| **已改善Data Warehouse區段中的空間處理**<br/>&#x200B;為了更符合Analysis Workspace，Data Warehouse現在會在區段值中保留空間。 這包括值開頭、中間或結尾的空格。<p>之前，Data Warehouse會依照下列方式處理空格：</p><ul><li>區段值開頭和結尾的空格已移除。</li><li>系統會將字詞之間的空格視為「contains」運運算元的分隔符號，因此每個字詞都會被評估為個別的值。</li><li>僅包含空格的值會因「contains」運運算元而被忽略。</li></ul><p>由於此變更，部分使用區段的Data Warehouse報表可能會傳回不同的結果。 如果您的區段使用包含空格的值，請檢查這些報表是否傳回您預期的結果。</p><p>如需詳細資訊，請參閱區段值](/help/components/segmentation/seg-reference/seg-operators.md#spaces)中的[空格。</p> | | 2027年1月4日 |
 | **Adobe Brand Visibility整合**<br/>&#x200B;將Adobe Brand Visibility與您組織的Adobe Analytics資料連結，以便測量AI驅動的探索如何轉化為實際的網站參與度和業務成果。<p>(文件連結待補充。)</p> | | TBD <br/> （原計畫於2026年10月） |
-| **CX Enterprise Coworker：在同事聊天中分析Adobe Analytics資料** <br/>Adobe CX Enterprise Coworker聊天現在可執行進階資料分析，而以前只能在Analysis Workspace中執行進階資料分析。 Co-worker Chat會存取您Adobe Analytics報表套裝中的資料，讓您探索該資料並獲得自然語言提示的答案。<p>如需詳細資訊，請參閱Adobe CX Enterprise Coworker檔案中的[使用同事聊天分析資料](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/data-insights/analytics-overview)。</p> | 2026年10月2日 | 2026年10月29日<p>（原計畫於2026年9月25日推出）</p> |
-| **CX Enterprise Coworker： Adobe Analytics資料的根本原因分析**<br/>&#x200B;同事聊天現在可以調查量度在您的Adobe Analytics報表套裝中變更的原因，而非僅報告其變更。 詢問已知量度在已知期間內的變更（例如「週二為什麼收入激增？」），同事聊天會揭示促成變更的維度和區段。<p>如需詳細資訊，請參閱Adobe CX Enterprise Coworker檔案中的[業務績效概觀](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/data-insights/business-performance/business-performance)。</p> | 2026年10月13日 | 2026年10月29日 |
-| **CX Enterprise Coworker：在Analysis Workspace中開啟視覺效果**<br/>&#x200B;當同事聊天從您的Adobe Analytics資料建立視覺效果時，您現在可以在新的Analysis Workspace專案中開啟它，以進行更深入的分析並取得更精細的控制。 <p>如需詳細資訊，請參閱Adobe CX Enterprise Coworker檔案中的[在Analysis Workspace中開啟視覺效果](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/data-insights/analytics-chat#open-a-visualization-in-analysis-workspace)。</p> | 2026年10月13日 | 2026年10月29日 |
-| **CX Enterprise Coworker：將專案移轉至Customer Journey Analytics**<br/>&#x200B;您現在可以使用同事將Adobe Analytics專案及其相關元件移轉至Customer Journey Analytics。 同事會驗證專案中的維度和量度已對應至您的Customer Journey Analytics資料檢視，協助您對應未對應的任何檢視，然後在Customer Journey Analytics中重新建立專案。 具有[!UICONTROL 元件移轉]許可權的使用者可以與同事移轉專案，即使他們不是管理員。 <p>以前您只能在Adobe Analytics使用者介面中或使用Adobe Analytics 2.0 API移轉專案。</p><p>如需詳細資訊，請參閱Adobe Analytics檔案中的[與同事將Adobe CX Enterprise Coworker專案移轉至Customer Journey Analytics](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/migrate-projects-aa-cja)。</p> | 2026年10月26日 | 2026年10月29日 |
+| **CX Enterprise Coworker：在同事聊天中分析Adobe Analytics資料** <br/>Adobe CX Enterprise Coworker聊天現在可執行進階資料分析，而以前只能在Analysis Workspace中執行進階資料分析。 Co-worker Chat會存取您Adobe Analytics報表套裝中的資料，讓您探索該資料並獲得自然語言提示的答案。<p>如需詳細資訊，請參閱Adobe CX Enterprise Coworker檔案中的[使用同事聊天分析資料](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/analytics-overview)。</p> | 2026年10月2日 | 2026年10月29日<p>（原計畫於2026年9月25日推出）</p> |
+| **CX Enterprise Coworker： Adobe Analytics資料的根本原因分析**<br/>&#x200B;同事聊天現在可以調查量度在您的Adobe Analytics報表套裝中變更的原因，而非僅報告其變更。 詢問已知量度在已知期間內的變更（例如「週二為什麼收入激增？」），同事聊天會揭示促成變更的維度和區段。<p>如需詳細資訊，請參閱Adobe CX Enterprise Coworker檔案中的[業務績效概觀](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/business-performance/business-performance)。</p> | 2026年10月13日 | 2026年10月29日 |
+| **CX Enterprise Coworker：在Analysis Workspace中開啟視覺效果**<br/>&#x200B;當同事聊天從您的Adobe Analytics資料建立視覺效果時，您現在可以在新的Analysis Workspace專案中開啟它，以進行更深入的分析並取得更精細的控制。 <p>如需詳細資訊，請參閱Adobe CX Enterprise Coworker檔案中的[在Analysis Workspace中開啟視覺效果](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/analytics-chat#open-a-visualization-in-analysis-workspace)。</p> | 2026年10月13日 | 2026年10月29日 |
+| **CX Enterprise Coworker：將專案移轉至Customer Journey Analytics**<br/>&#x200B;您現在可以使用同事將Adobe Analytics專案及其相關元件移轉至Customer Journey Analytics。 同事會驗證專案中的維度和量度已對應至您的Customer Journey Analytics資料檢視，協助您對應未對應的任何檢視，然後在Customer Journey Analytics中重新建立專案。 具有[!UICONTROL 元件移轉]許可權的使用者可以與同事移轉專案，即使他們不是管理員。 <p>以前您只能在Adobe Analytics使用者介面中或使用Adobe Analytics 2.0 API移轉專案。</p><p>如需詳細資訊，請參閱Adobe Analytics檔案中的[與同事將Adobe CX Enterprise Coworker專案移轉至Customer Journey Analytics](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/migrate-projects-aa-cja)。</p> | 2026年10月26日 | 2026年10月29日 |
 
 ### Adobe Analytics 中的修正
 
@@ -82,6 +82,12 @@ ht-degree: 24%
 **排程報告**： AN-512029、AN-498635、AN-494373、AN-493900
 **分段**： AN-501768、AN-504667、AN-510436、AN-510285、AN-513289、AN-458284、AN-463078
 **其他**： AN-511521、AN-508173、AN-508526、AN-510535、AN-504260、AN-502125、AN-501895、AN-504002、AN-498558、AN-497014、AN-495628、AN-499726、AN-499399、AN-510733
+
+### 給 Adobe Analytics 管理員的重要通知 {#admin}
+
+| 通知 | 新增或更新日期 | 說明 |
+| --- | --- | --- |
+| **資料摘要中的DMA資料即將變更** | 2026年12月15日 | Nielsen已更新其指定市場區域(DMA)資料（與資料摘要相關）的授權條款。 自&#x200B;**2027年3月31日起**，資料摘要中的`geo_dma`和`m_geo_dma`欄僅會針對直接與Nielsen有授權合約的組織填入。 對於所有其他組織，這些欄會保留在資料摘要中，以便現有摘要設定可繼續運作，但它們在新傳送的檔案中包含空白字串(`""`)。<p>此變更不會影響Analysis Workspace、Data Warehouse或排程報表中的DMA資料。 在2027年3月31日之前傳送的資料摘要檔案不會變更。</p><p>如果您的組織仰賴資料摘要中的DMA資料，請在2027年3月31日前開始Nielsen授權程式，以免中斷。</p><p>如需詳細資訊，包括如何在取得Nielsen授權後，為貴組織啟用DMA資料，請參閱資料摘要中的[DMA資料](/help/export/analytics-data-feed/c-df-contents/dma-data.md)。</p> |
 
 ### 生命週期結束 (EOL) 重要通知 {#eol}
 
@@ -106,5 +112,5 @@ ht-degree: 24%
 >* [2026年舊版發行說明](/help/release-notes/2026.md)
 >* [Customer Journey Analytics 發行說明](https://experienceleague.adobe.com/docs/analytics-platform/using/releases/latest.html?lang=zh-hant)
 >* [串流媒體服務發行說明](https://experienceleague.adobe.com/zh-hant/docs/media-analytics/using/release-notes/release-notes)
->* [Adobe CX Enterprise 產品](https://business.adobe.com/tw/products/adobe-experience-cloud-products.html)的最新發行更新
+>* [Adobe CX Enterprise 產品](https://business.adobe.com/products/adobe-experience-cloud-products.html)的最新發行更新
 
