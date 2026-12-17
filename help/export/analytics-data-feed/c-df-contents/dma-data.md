@@ -63,7 +63,7 @@ Nielsen已更新其指定市場區域(DMA)資料（與資料摘要相關）的�
 
 ### 步驟3：透過Adobe確認您的Nielsen授權
 
-您與Nielsen的合約生效後，[請連絡客戶服務](https://experienceleague.adobe.com/?support-solution=Analytics#support)。 接著Adobe就能為貴組織啟用DMA資料。
+您與Nielsen的合約生效後，[請連絡客戶服務](https://experienceleague.adobe.com/zh-hant?support-solution=Analytics#support)。 接著Adobe就能為貴組織啟用DMA資料。
 
 啟用DMA資料後，`geo_dma`和`m_geo_dma`欄會繼續填入新傳遞的資料摘要檔案中。
 
